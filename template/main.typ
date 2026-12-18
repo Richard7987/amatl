@@ -1,4 +1,5 @@
 #import "@preview/amatl:0.1.0": poster, section, callout, badge
+// More palettes, header layouts, charts and diagrams: Amatl Pro, https://nezzontli.xyz/shop/amatl-pro/
 
 #let placeholder(height, label) = rect(
   width: 100%, height: height, fill: luma(242), radius: 0.27em,

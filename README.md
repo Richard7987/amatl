@@ -57,7 +57,26 @@ The default font is [Inter](https://rsms.me/inter/); install it, or pass another
 
 ## Amatl Pro
 
-A paid edition with more palettes, layouts, chart and diagram styles, and complete example posters is available at [nezzontli.xyz](https://nezzontli.xyz).
+Need charts, diagrams or a different look? **[Amatl Pro](https://nezzontli.xyz/shop/amatl-pro/)** builds on this template and keeps the same syntax, so a poster started here moves over by changing one import.
+
+![Three Amatl Pro example posters (physics, biology and computing) and its seven color palettes](docs/pro-preview.png)
+
+| | Amatl (this package) | Amatl Pro |
+|---|---|---|
+| Price | Free, MIT-0 | USD 14, one-time |
+| Color palettes | Navy, with manual overrides | 7 ready-made: navy, burgundy, forest, graphite, terracotta, violet, high contrast |
+| Header layouts | Title band | Title band, centered with two logos, minimal |
+| Page sizes | A0, A1, custom | A0, A1, A2, 36×48 in, 24×36 in, custom |
+| Charts | Bring your own | [Lilaq](https://typst.app/universe/package/lilaq) charts styled from the palette |
+| Flow diagrams | Bring your own | One-line pipeline diagrams with [Fletcher](https://typst.app/universe/package/fletcher) |
+| QR codes | Manual, via `header-right` | `qr: ((url, [Code]), ...)` in the header |
+| Empty space at the bottom of a column | Adjust by hand | `fill-figure` grows a figure to fill the column |
+| Bibliography | Manual footer | `references("refs.bib")` in columns |
+| Highlighted numbers | | `stat` blocks |
+| Global text size | | `text-scale` |
+| Examples | This template | 3 complete posters (source and PDF) and a PDF guide |
+
+Get it at [nezzontli.xyz/shop/amatl-pro](https://nezzontli.xyz/shop/amatl-pro/).
 
 ## License
 
