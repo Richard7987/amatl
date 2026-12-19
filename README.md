@@ -78,6 +78,10 @@ Need charts, diagrams or a different look? **[Amatl Pro](https://nezzontli.xyz/s
 
 Get it at [nezzontli.xyz/shop/amatl-pro](https://nezzontli.xyz/shop/amatl-pro/).
 
+## Showcase
+
+Made a poster with Amatl? [Share it](https://github.com/Richard7987/amatl/issues/new?template=showcase.yml), and it may be featured alongside the examples.
+
 ## License
 
 MIT No Attribution (MIT-0).
